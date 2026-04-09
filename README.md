@@ -201,8 +201,8 @@ sudo modprobe aipu   # NPU
 或预设 sudo 密码:
 
 ```bash
-SUDO_PASS=0603 bash cix_deploy.sh
-SUDO_PASS=0603 bash cix_vpu_npu_deploy.sh
+SUDO_PASS=your_password bash cix_deploy.sh
+SUDO_PASS=your_password bash cix_vpu_npu_deploy.sh
 ```
 
 ### 脚本说明
